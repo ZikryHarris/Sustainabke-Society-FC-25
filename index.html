@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Conserve Energy Today</title>
+    <meta
+      name="claude:search"
+      content="A cozy watercolor-style campus energy-saving website with a pull-cord light that dims a hand-painted student room, a broadcast video slot, ten illustrated flip cards that bust energy myths, a room where visitors click appliances off, a catch-the-good-habits arcade game, a pledge tree for feedback and a survey results dashboard. Cream, leaf green and warm yellow palette with rounded friendly type."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Fredoka:wght@500;600;700&amp;family=Nunito:wght@400;600;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="in">
+        <b
+          ><svg width="26" height="26" viewBox="0 0 24 24">
+            <path
+              d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"
+              fill="#F5D66B"
+              stroke="#285B38"
+              stroke-width="1.5"
+            ></path>
+            <rect x="8.5" y="18" width="7" height="2.4" rx="1" fill="#8EBD65"></rect></svg
+          >Conserve Energy</b
+        >
+        <div class="scroll">
+          <a href="#home">Home</a><a href="#broadcast">Broadcast</a><a href="#results">Survey results</a
+          ><a href="#myths">Myth busters</a><a href="#room">The room</a><a href="#game">Game</a
+          ><a href="#feedback">Feedback</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== 1. HOME ===== -->
+    <section id="home">
+      <div class="in">
+        <div class="hero" id="hero">
+          <div class="scene">
+            <img class="bg" src="images/hero-bg.webp" alt="" />
+            <div class="bulb">
+              <img class="b-off" src="images/bulb-off.webp" alt="" /><img
+                class="b-on"
+                src="images/bulb-on.webp"
+                alt="A glowing light bulb with a pull cord"
+              />
+            </div>
+            <button class="pullzone" id="bulb" aria-label="Pull the cord to switch the light on or off"></button>
+            <div class="pullnote" aria-live="polite"><span id="bulbmsg">pull me!</span></div>
+          </div>
+          <div class="htext">
+            <p class="hand">Conserve Energy Today, Sustain Our Tomorrow</p>
+            <h1>Is your room <span class="brush">secretly wasting</span> energy?</h1>
+            <p class="hsub">
+              Most of the electricity we waste is in rooms nobody is using. Pull the cord and watch the whole page
+              switch off.
+            </p>
+            <div class="row">
+              <a href="#broadcast" class="btn">▶ Watch the broadcast</a
+              ><a href="#myths" class="btn o">Bust the myths</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 1b. BROADCAST ===== -->
+    <section id="broadcast">
+      <div class="video" id="video">
+        <div class="frame">
+          <div>
+            <div>
+              <div class="play">
+                <svg width="34" height="34" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#1f3527"></path></svg>
+              </div>
+              <b style="font-family: Fredoka; font-size: 22px">Our energy broadcast</b><br /><span
+                class="note"
+                style="opacity: 0.85"
+                >Video goes here: embed the YouTube or Drive link from the Editing Team</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="vtext">
+          <svg class="vinyl" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="vring" d="M100 100 m-27 0 a27 27 0 1 1 54 0 a27 27 0 1 1 -54 0"></path></defs>
+            <circle cx="100" cy="100" r="98" fill="#1f3527"></circle>
+            <circle cx="100" cy="100" r="40" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="44" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="48" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="52" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="56" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="60" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="64" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="68" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="72" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="76" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="80" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="84" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="88" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <circle cx="100" cy="100" r="92" fill="none" stroke="#3b5a45" stroke-width="0.7"></circle>
+            <path
+              d="M40 60 A70 70 0 0 1 100 30"
+              fill="none"
+              stroke="#ffffff30"
+              stroke-width="5"
+              stroke-linecap="round"
+            ></path>
+            <circle cx="100" cy="100" r="36" fill="#F5D66B"></circle>
+            <text font-family="Fredoka" font-size="8.5" font-weight="600" fill="#1f3527" letter-spacing="1.2">
+              <textPath href="#vring">ENERGY BROADCAST • CONSERVE ENERGY •</textPath>
+            </text>
+            <path
+              d="M100 88a9 9 0 0 0-5 16.4c1 .8 1.6 1.8 1.6 3v2h6.8v-2c0-1.2.6-2.2 1.6-3A9 9 0 0 0 100 88z"
+              fill="#285B38"
+            ></path>
+            <circle cx="100" cy="100" r="3" fill="#1f3527"></circle>
+          </svg>
+          <p class="onair"><span></span>On air now</p>
+          <p class="hand">Watch first</p>
+          <h2 style="font-size: clamp(28px, 4vw, 40px)">Small switches, big difference</h2>
+          <p>
+            Our Broadcast Team breaks down why saving electricity matters, the habits that quietly waste it, and easy
+            ways to cut back at home, in class and in the office.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. SURVEY RESULTS ===== -->
+    <section id="results">
+      <div class="in rintro">
+        <p class="hand">What our survey found</p>
+        <h2>We say one thing. We do another.</h2>
+        <p class="nresp"><span class="src" id="rsrc">Sample data</span> <span id="kpis">Based on 64 responses</span></p>
+      </div>
+      <div class="story" id="story">
+        <div class="in trio">
+          <div class="slide card s1 go">
+            <p class="step">① What we say vs what we do</p>
+            <div class="bars">
+              <div class="plot">
+                <div class="bar1" style="--h: 81%"><span>81%</span></div>
+                <div class="gap" style="--b: 28%; --h: 53%"><span>53% gap</span></div>
+                <div class="bar2" style="--h: 28%"><span>28%</span></div>
+              </div>
+              <div class="labels"><em>Say it matters</em><em>Always switch off</em></div>
+            </div>
+            <p class="say">
+              <b class="cnt g" data-to="81">81</b>% say saving electricity matters. Only
+              <b class="cnt r" data-to="28">28</b>% always switch off the lights.
+            </p>
+          </div>
+          <div class="slide card s2 go">
+            <p class="step">② Why the gap?</p>
+            <div class="crowd">
+              <span class="p f" style="--i: 0"
+                ><i>?</i
+                ><svg viewBox="0 0 24 40">
+                  <path
+                    d="M12 1.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13zM2 40c0-15 4-22 10-22s10 7 10 22z"
+                  ></path></svg></span
+              ><span class="p f" style="--i: 1"
+                ><i>?</i
+                ><svg viewBox="0 0 24 40">
+                  <path
+                    d="M12 1.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13zM2 40c0-15 4-22 10-22s10 7 10 22z"
+                  ></path></svg></span
+              ><span class="p f" style="--i: 2"
+                ><i>?</i
+                ><svg viewBox="0 0 24 40">
+                  <path
+                    d="M12 1.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13zM2 40c0-15 4-22 10-22s10 7 10 22z"
+                  ></path></svg></span
+              ><span class="p f" style="--i: 3"
+                ><i>?</i
+                ><svg viewBox="0 0 24 40">
+                  <path
+                    d="M12 1.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13zM2 40c0-15 4-22 10-22s10 7 10 22z"
+                  ></path></svg></span
+              ><span class="p f" style="--i: 4"
+                ><i>?</i
+                ><svg viewBox="0 0 24 40">
+                  <path
+                    d="M12 1.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13zM2 40c0-15 4-22 10-22s10 7 10 22z"
+                  ></path></svg></span
+              ><span class="p f" style="--i: 5"
+                ><i>?</i
+                ><svg viewBox="0 0 24 40">
+                  <path
+                    d="M12 1.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13zM2 40c0-15 4-22 10-22s10 7 10 22z"
+                  ></path></svg></span
+              ><span class="p" style="--i: 6"
+                ><svg viewBox="0 0 24 40">
+                  <path
+                    d="M12 1.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13zM2 40c0-15 4-22 10-22s10 7 10 22z"
+                  ></path></svg></span
+              ><span class="p" style="--i: 7"
+                ><svg viewBox="0 0 24 40">
+                  <path
+                    d="M12 1.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13zM2 40c0-15 4-22 10-22s10 7 10 22z"
+                  ></path></svg></span
+              ><span class="p" style="--i: 8"
+                ><svg viewBox="0 0 24 40">
+                  <path
+                    d="M12 1.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13zM2 40c0-15 4-22 10-22s10 7 10 22z"
+                  ></path></svg></span
+              ><span class="p" style="--i: 9"
+                ><svg viewBox="0 0 24 40">
+                  <path d="M12 1.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 0 1 0-13zM2 40c0-15 4-22 10-22s10 7 10 22z"></path></svg
+              ></span>
+            </div>
+            <p class="say">
+              <b class="r">6 in 10</b> of us don't skip it on purpose. We simply <b class="r">forget</b>.
+            </p>
+            <p class="punch late">Next time you leave a room… will you remember?</p>
+          </div>
+          <div class="slide card s3 go">
+            <p class="step">③ The good news</p>
+            <div class="switch"><div class="knob"></div></div>
+            <p class="say"><b class="cnt g" data-to="66">66</b>% want to do better.</p>
+            <p class="punch late">Be one who actually switches off.</p>
+            <p class="cta late2">
+              <a class="btn y" href="#myths">Bust the myths</a> <a class="btn o" href="#feedback">Make a pledge</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. MYTH BUSTERS ===== -->
+    <section id="myths">
+      <div class="in">
+        <p class="hand">Guess first, then flip</p>
+        <h2>Myth busters</h2>
+        <p class="lead">
+          Twelve everyday questions about saving electricity. Make your guess, then tap the card to see the answer.
+        </p>
+        <div class="mbar">
+          <b id="mcount">0 / 12 answered</b>
+          <div class="meter"><div id="mfill" style="width: 0%"></div></div>
+          <button class="btn o" id="mreset">Flip all back</button>
+        </div>
+        <div class="myths" id="mgrid">
+          <button class="flip" data-i="0" aria-label="Question 1, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/m1-temp.webp" alt="" loading="lazy" /></div>
+                <small>Q1</small>
+                <p>Air-con at 16°C or 25°C: which cools you down faster?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/m1-temp.webp" alt="" loading="lazy" /></div>
+                <small>Same speed. Pick 25°C.</small>
+                <p>
+                  The air-con cools at the same rate whatever you set. 16°C only makes it run longer and use more.
+                  24–25°C is comfortable and saves energy.
+                </p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="1" aria-label="Question 2, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/q2-ac-rest.webp" alt="" loading="lazy" /></div>
+                <small>Q2</small>
+                <p>Should the air-con take a break? Switch it off for a while, then on again?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/q2-ac-rest.webp" alt="" loading="lazy" /></div>
+                <small>No need. Keep it steady at 25°C.</small>
+                <p>
+                  Air-cons do not need a rest. Switching off and on while you are still in the room makes it work hard
+                  to cool down all over again. Set 24–25°C and let it run. Switch off when you leave.
+                </p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="2" aria-label="Question 3, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/m3-acfan.webp" alt="" loading="lazy" /></div>
+                <small>Q3</small>
+                <p>Air-con and fan together: double the electricity?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/m3-acfan.webp" alt="" loading="lazy" /></div>
+                <small>No. It can save energy.</small>
+                <p>
+                  A fan uses about 50 W, the air-con about 1,000 W. With the fan on, you feel cooler, so you can set the
+                  air-con a couple of degrees higher.
+                </p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="3" aria-label="Question 4, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/q4-two-ac.webp" alt="" loading="lazy" /></div>
+                <small>Q4</small>
+                <p>Two air-cons on at home: does it use much more electricity?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/q4-two-ac.webp" alt="" loading="lazy" /></div>
+                <small>Yes, roughly double.</small>
+                <p>Each air-con draws its own power. Close the doors and cool only the room you are actually in.</p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="4" aria-label="Question 5, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/q5-charger-full.webp" alt="" loading="lazy" /></div>
+                <small>Q5</small>
+                <p>When your phone is full, does the charger cut the electricity by itself?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/q5-charger-full.webp" alt="" loading="lazy" /></div>
+                <small>Not completely.</small>
+                <p>
+                  The phone stops filling up, but a charger left in the socket still draws a little power, day and
+                  night. Unplug it once you are done.
+                </p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="5" aria-label="Question 6, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/q6-door-open.webp" alt="" loading="lazy" /></div>
+                <small>Q6</small>
+                <p>Air-con on with the door or window open: does it matter?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/q6-door-open.webp" alt="" loading="lazy" /></div>
+                <small>Yes. You are cooling the corridor.</small>
+                <p>
+                  Cold air escapes and warm air pours in, so the air-con runs flat out and never catches up. Close doors
+                  and windows first.
+                </p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="6" aria-label="Question 7, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/m7-scale.webp" alt="" loading="lazy" /></div>
+                <small>Q7</small>
+                <p>One hour of air-con, or a whole year of charging your phone: which uses more?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/m7-scale.webp" alt="" loading="lazy" /></div>
+                <small>Almost the same! About 5–6 hours of air-con = a full year of phone charging.</small>
+                <p>
+                  An air-con uses about 1 kWh an hour. Charging a phone once a day for a whole year adds up to only
+                  about 5.5 kWh.
+                </p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="7" aria-label="Question 8, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/m8-one-kwh.webp" alt="" loading="lazy" /></div>
+                <small>Q8</small>
+                <p>What can just 1 kWh of electricity do?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/m8-one-kwh.webp" alt="" loading="lazy" /></div>
+                <small>Less than you think, or more.</small>
+                <p>
+                  Run an air-con for about 1 hour. Or keep an LED bulb on for about 4 days. Or charge your phone around
+                  65 times.
+                </p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="8" aria-label="Question 9, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/m9-shower.webp" alt="" loading="lazy" /></div>
+                <small>Q9</small>
+                <p>A 10-minute hot shower with an instant water heater: how much electricity is that?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/m9-shower.webp" alt="" loading="lazy" /></div>
+                <small>About 40 phone charges.</small>
+                <p>
+                  Instant water heaters are powerful, often around 3.6 kW. Ten minutes uses about 0.6 kWh. Shorter
+                  showers save more than you think.
+                </p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="9" aria-label="Question 10, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/m10-bulbs.webp" alt="" loading="lazy" /></div>
+                <small>Q10</small>
+                <p>LED or old-style bulb: how big is the difference?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/m10-bulbs.webp" alt="" loading="lazy" /></div>
+                <small>LEDs use at least 75% less.</small>
+                <p>Same light, at least 75% less energy, and they last up to 25 times longer.</p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="10" aria-label="Question 11, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/m11-rice.webp" alt="" loading="lazy" /></div>
+                <small>Q11</small>
+                <p>Rice cooker left on "keep warm" all day: does it use much?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/m11-rice.webp" alt="" loading="lazy" /></div>
+                <small>Up to about 1 kWh a day.</small>
+                <p>
+                  Keep warm draws a small amount, often 30–50 W, but all day long. That can match running an air-con for
+                  an hour. Unplug it once the rice is done.
+                </p>
+                <i>Tap to flip back</i>
+              </div>
+            </div></button
+          ><button class="flip" data-i="11" aria-label="Question 12, tap to see the answer">
+            <div class="inner">
+              <div class="face front">
+                <div class="pic"><img src="images/m12-power.webp" alt="" loading="lazy" /></div>
+                <small>Q12</small>
+                <p>Where does most of our electricity come from?</p>
+                <i>Tap for the answer</i>
+              </div>
+              <div class="face back">
+                <div class="pic"><img src="images/m12-power.webp" alt="" loading="lazy" /></div>
+                <small>Burning gas and coal.</small>
+                <p>
+                  In Peninsular Malaysia, every 1 kWh releases about 0.74 kg of CO₂ at the power station. Saving
+                  electricity means burning less.
+                </p>
+                <i>Tap to flip back</i>
+              </div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. THE ROOM ===== -->
+    <section id="room">
+      <div class="in">
+        <p class="hand">Click to switch off</p>
+        <h2>Nobody is in this room</h2>
+        <p class="lead">
+          But everything is still running. Click each appliance to switch it off and watch the energy meter drop. The
+          mini fridge stays on.
+        </p>
+        <div class="rm">
+          <div class="room" id="rbox">
+            <button class="dev d-light on" data-id="light" aria-label="Ceiling light">
+              <span class="fx"></span><img src="images/app-light.webp" alt="" /><span class="nm"
+                >Ceiling light<small> · 12h/day</small></span
+              >
+            </button>
+            <button class="dev d-ac on" data-id="ac" aria-label="Air conditioner">
+              <img src="images/app-ac.webp" alt="" /><span class="fx"></span
+              ><span class="nm">Air-con<small> · 8h/day</small></span>
+            </button>
+            <button class="dev d-fan on" data-id="fan" aria-label="Fan">
+              <img src="images/app-fan.webp" alt="" /><span class="fx"></span
+              ><span class="nm">Fan<small> · 12h/day</small></span>
+            </button>
+            <button class="dev d-lamp on" data-id="lamp" aria-label="Desk lamp">
+              <span class="fx"></span><img src="images/app-lamp.webp" alt="" /><span class="nm"
+                >Desk lamp<small> · 12h/day</small></span
+              >
+            </button>
+            <button class="dev d-pc on" data-id="pc" aria-label="Computer">
+              <img src="images/app-pc.webp" alt="" /><span class="fx"></span
+              ><span class="nm">Computer<small> · 12h/day</small></span>
+            </button>
+            <button class="dev d-charger on" data-id="charger" aria-label="Phone charger left plugged in with no phone">
+              <img src="images/app-charger.webp" alt="" /><span class="fx"></span
+              ><span class="nm">Charger<small> · 24h/day</small></span>
+            </button>
+            <div class="shade" id="shade" style="opacity: 0"></div>
+          </div>
+          <div class="watt" aria-live="polite">
+            <div>This empty room is using</div>
+            <div class="big"><span id="wnow">1223</span> W</div>
+            <div class="wbar"><div id="wfill" style="width: 100%"></div></div>
+            <div class="rhead">Each one runs for a different time, so each uses a different amount in a month:</div>
+            <div id="rlist" class="rlist">
+              <div class="rrow">
+                <span class="rn">Air-con</span><span class="rh">1000 W × 8 h</span
+                ><span class="rb"><i style="width: 100%"></i></span><span class="rk">240 kWh</span>
+              </div>
+              <div class="rrow">
+                <span class="rn">Computer</span><span class="rh">120 W × 12 h</span
+                ><span class="rb"><i style="width: 18.000000000000004%"></i></span><span class="rk">43 kWh</span>
+              </div>
+              <div class="rrow">
+                <span class="rn">Fan</span><span class="rh">55 W × 12 h</span
+                ><span class="rb"><i style="width: 8.25%"></i></span><span class="rk">20 kWh</span>
+              </div>
+              <div class="rrow">
+                <span class="rn">Ceiling light</span><span class="rh">36 W × 12 h</span
+                ><span class="rb"><i style="width: 5.4%"></i></span><span class="rk">13 kWh</span>
+              </div>
+              <div class="rrow">
+                <span class="rn">Desk lamp</span><span class="rh">10 W × 12 h</span
+                ><span class="rb"><i style="width: 1.5000000000000002%"></i></span><span class="rk">3.6 kWh</span>
+              </div>
+              <div class="rrow">
+                <span class="rn">Charger</span><span class="rh">2 W × 24 h</span
+                ><span class="rb"><i style="width: 0.6%"></i></span><span class="rk">1.4 kWh</span>
+              </div>
+            </div>
+            <div class="rsum">Total: <b id="rtot">321</b> kWh a month</div>
+            <div class="money" id="money">
+              <div>In one month, the power station burns gas and coal to make this, releasing</div>
+              <div class="bign">238 kg <small>of CO₂</small></div>
+              <div class="eq">= 11 trees working a whole year to soak it up</div>
+              <div class="cups">
+                <svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect></svg
+                ><svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect></svg
+                ><svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect></svg
+                ><svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect></svg
+                ><svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect></svg
+                ><svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect></svg
+                ><svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect></svg
+                ><svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect></svg
+                ><svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect></svg
+                ><svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect></svg
+                ><svg viewBox="0 0 20 28">
+                  <circle cx="10" cy="10" r="8" fill="#8EBD65" stroke="#FFF9E9" stroke-width="1.2"></circle>
+                  <circle cx="6" cy="13" r="5" fill="#8EBD65"></circle>
+                  <circle cx="14" cy="13" r="5" fill="#8EBD65"></circle>
+                  <rect x="8.5" y="16" width="3" height="11" fill="#c98c4a"></rect>
+                </svg>
+              </div>
+            </div>
+            <p style="margin: 16px 0 0"><button class="btn y" id="rreset">Switch everything back on</button></p>
+            <details class="how">
+              <summary>How we worked this out</summary>
+              Each appliance is left on for its own typical hours a day (shown on its label), for 30 days. kWh = watts ×
+              hours ÷ 1000. Typical wattages, rounded. CO₂ is a gas, but it still has weight: making 1 kWh from gas and
+              coal releases about 0.74 kg of it. That figure is the Energy Commission's 2024 Peninsular grid factor. One
+              tree absorbs roughly 22 kg of CO₂ a year. Money uses TNB's 2025 domestic rate of about 44 sen per kWh.
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. GAME ===== -->
+    <section id="game">
+      <div class="in">
+        <p class="hand">Test what you just learned</p>
+        <h2>Catch the good habits</h2>
+        <p class="lead">
+          Habits are falling from the sky. Move the basket to catch the energy-smart ones and dodge the wasteful ones.
+          Catch three bad habits and it is lights out.
+        </p>
+        <div class="gwrap">
+          <div class="arena" id="arena">
+            <div class="basket" id="basket" style="transform: translateX(307px)">
+              <img src="images/game-girl.webp" alt="A student holding a basket" />
+            </div>
+            <div class="toast" id="toast"></div>
+            <div class="over" id="gover">
+              <div>
+                <h3 id="gtitle">Ready?</h3>
+                <p id="gsum">Drag, move your mouse, or use the ← → keys.</p>
+                <ul id="glearn"></ul>
+                <button class="btn y" id="gstart">Start game</button>
+              </div>
+            </div>
+          </div>
+          <div class="hud" aria-live="polite">
+            <div class="row">
+              <div>Score<b id="gscore">0</b></div>
+              <div>Time<b id="gtime">40</b></div>
+            </div>
+            <div>Lives</div>
+            <div class="lives" id="glives"><i class=""></i><i class=""></i><i class=""></i></div>
+            <div class="legend" style="margin-top: 18px">
+              <span><em style="background: var(--l); color: var(--ink)">Catch</em> energy-smart habits · +10</span>
+              <span><em style="background: #b5452e; color: #fff">Dodge</em> wasteful habits · lose a life</span>
+            </div>
+            <p class="note" style="color: var(--cream); margin: 14px 0 0">
+              Every bad habit you catch shows the myth behind it, so you learn even when you lose.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. FEEDBACK ===== -->
+    <section id="feedback">
+      <div class="in">
+        <p class="hand">Tell us</p>
+        <h2>How was our website?</h2>
+        <p class="lead">Rate the website, tell us what to improve, and hang your pledge on our tree.</p>
+        <div class="fb">
+          <form class="card box" id="pform">
+            <b>How bright did we make your day?</b>
+            <div class="rate" id="rate">
+              <button type="button" data-n="1" aria-label="1 of 5">
+                <svg viewBox="0 0 40 50">
+                  <path
+                    class="g"
+                    d="M20 3a15 15 0 0 0-9 27c2 2 3 4 3 6v2h12v-2c0-2 1-4 3-6A15 15 0 0 0 20 3z"
+                    stroke="#285B38"
+                    stroke-width="2.5"
+                  ></path>
+                  <rect x="14" y="40" width="12" height="6" rx="2" fill="#8EBD65"></rect>
+                </svg></button
+              ><button type="button" data-n="2" aria-label="2 of 5">
+                <svg viewBox="0 0 40 50">
+                  <path
+                    class="g"
+                    d="M20 3a15 15 0 0 0-9 27c2 2 3 4 3 6v2h12v-2c0-2 1-4 3-6A15 15 0 0 0 20 3z"
+                    stroke="#285B38"
+                    stroke-width="2.5"
+                  ></path>
+                  <rect x="14" y="40" width="12" height="6" rx="2" fill="#8EBD65"></rect>
+                </svg></button
+              ><button type="button" data-n="3" aria-label="3 of 5">
+                <svg viewBox="0 0 40 50">
+                  <path
+                    class="g"
+                    d="M20 3a15 15 0 0 0-9 27c2 2 3 4 3 6v2h12v-2c0-2 1-4 3-6A15 15 0 0 0 20 3z"
+                    stroke="#285B38"
+                    stroke-width="2.5"
+                  ></path>
+                  <rect x="14" y="40" width="12" height="6" rx="2" fill="#8EBD65"></rect>
+                </svg></button
+              ><button type="button" data-n="4" aria-label="4 of 5">
+                <svg viewBox="0 0 40 50">
+                  <path
+                    class="g"
+                    d="M20 3a15 15 0 0 0-9 27c2 2 3 4 3 6v2h12v-2c0-2 1-4 3-6A15 15 0 0 0 20 3z"
+                    stroke="#285B38"
+                    stroke-width="2.5"
+                  ></path>
+                  <rect x="14" y="40" width="12" height="6" rx="2" fill="#8EBD65"></rect>
+                </svg></button
+              ><button type="button" data-n="5" aria-label="5 of 5">
+                <svg viewBox="0 0 40 50">
+                  <path
+                    class="g"
+                    d="M20 3a15 15 0 0 0-9 27c2 2 3 4 3 6v2h12v-2c0-2 1-4 3-6A15 15 0 0 0 20 3z"
+                    stroke="#285B38"
+                    stroke-width="2.5"
+                  ></path>
+                  <rect x="14" y="40" width="12" height="6" rx="2" fill="#8EBD65"></rect>
+                </svg>
+              </button>
+            </div>
+            <p id="rmsg" class="note" style="margin: 0 0 10px">Tap a bulb to rate the website.</p>
+            <b>Which part did you like most?</b>
+            <div class="chips one" id="fav">
+              <label><input type="radio" name="fav" value="Broadcast" />Broadcast</label
+              ><label><input type="radio" name="fav" value="Survey results" />Survey results</label
+              ><label><input type="radio" name="fav" value="Myth busters" />Myth busters</label
+              ><label><input type="radio" name="fav" value="The room" />The room</label
+              ><label><input type="radio" name="fav" value="Game" />Game</label>
+            </div>
+            <b>I pledge to…</b>
+            <div class="chips" id="chips">
+              <label
+                ><input type="checkbox" id="pl0" value="Switch off lights when I leave" />Switch off lights when I
+                leave</label
+              ><label><input type="checkbox" id="pl1" value="Unplug idle chargers" />Unplug idle chargers</label
+              ><label
+                ><input type="checkbox" id="pl2" value="Set the air-con to 24°C or higher" />Set the air-con to 24°C or
+                higher</label
+              ><label><input type="checkbox" id="pl3" value="Use natural light" />Use natural light</label
+              ><label
+                ><input type="checkbox" id="pl4" value="Shut down my PC after class" />Shut down my PC after
+                class</label
+              ><label><input type="checkbox" id="pl5" value="Remind my friends" />Remind my friends</label>
+            </div>
+            <div class="two">
+              <label><b>Name or nickname</b><input type="text" id="pname" placeholder="e.g. Aina from FCI" /></label>
+              <label
+                ><b>What should we improve?</b
+                ><input type="text" id="pnote" placeholder="Anything confusing or missing?"
+              /></label>
+            </div>
+            <p style="margin: 14px 0 0"><button class="btn" type="submit">Send feedback &amp; hang my leaf</button></p>
+          </form>
+          <div class="tside">
+            <div class="tree" id="tree">
+              <span class="leaf" tabindex="0" style="left: 21%; top: 19%; --r: -6deg"
+                >Mei Ling<span class="tip">Switch off lights when I leave</span></span
+              ><span class="leaf" tabindex="0" style="left: 33%; top: 11%; --r: 6deg"
+                >Haziq<span class="tip"
+                  >Set the air-con to 24°C or higher<br />“Did not know about the 16°C myth!”</span
+                ></span
+              ><span class="leaf" tabindex="0" style="left: 52%; top: 11%; --r: -6deg"
+                >Priya<span class="tip">Unplug idle chargers</span></span
+              ><span class="leaf" tabindex="0" style="left: 69%; top: 16%; --r: 6deg"
+                >Adam<span class="tip">Use natural light</span></span
+              ><span class="leaf" tabindex="0" style="left: 86%; top: 24%; --r: -6deg"
+                >Wei Jie<span class="tip">Remind my friends<br />“The game was fun”</span></span
+              >
+            </div>
+            <div class="more">
+              <b id="lcount">5</b> leaves on the tree <span id="lmore"></span> ·
+              <span class="note">Sample leaves shown. Hover a leaf to read the pledge.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p><b style="font-family: Fredoka; font-size: 20px">Conserve Energy Today, Sustain Our Tomorrow</b></p>
+      <p>Sustainable Society (LSSW4112) · Group FC25 · Faculty of Computing and Informatics, MMU</p>
+      <p class="note">Instagram: @conserveenergy.sustain</p>
+    </footer>
+  </body>
+</html>
