@@ -410,3 +410,50 @@ html.off footer{background:#214a30}
 @media (min-width:900px) and (min-height:600px){#myths{padding-left:clamp(16px,2vw,32px);padding-right:clamp(16px,2vw,32px)}.myths{gap:14px}}
 .tree{aspect-ratio:4/3;background-image:url(images/pledge-tree2.webp)}
 @media (min-width:900px) and (min-height:600px){.tside .tree{max-width:calc((100svh - 61px - 200px) * 4 / 3)}}
+
+
+/* ===== Full survey results (added with the survey data; A: please restyle as you like) ===== */
+#results{height:auto;overflow:visible;justify-content:flex-start}
+#rall{scroll-margin-top:16px}
+#rall .bar{grid-template-columns:minmax(0,11em) minmax(0,1fr) 6.6em}
+#rall .bar .v{white-space:nowrap}
+#rall .takeaway{margin:12px 0 0;font-weight:700;color:var(--f)}
+#rall .idea h3{font-size:19px;margin:0}
+#rall .idea p{margin:6px 0 0}
+#rall .plan{margin:0;padding-left:22px;display:grid;gap:14px}
+#rall a{color:var(--f);font-weight:700}
+#rall #rfiles{margin:18px 0 0;opacity:1;font-size:15px}
+@media(max-width:600px){#rall .bar{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 6.4em}}
+/* real gap is smaller than the sample one, so its label sits on the dashed line, clear of the 67% */
+.gap span{top:0}
+#rall .ideas{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+
+/* ===== Added with the new interactions (A: please restyle as you like) ===== */
+/* myth quiz: guess buttons on the front, verdict on the back */
+.flip.right,.flip.wrong{cursor:pointer}
+.opts{display:flex;gap:6px;margin-top:auto;padding-top:8px}
+.opts button{flex:1;padding:4px 6px;font-size:14px;line-height:1.15;border-radius:12px;background:var(--soft);color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.opts button:hover{background:var(--y)}
+.right .opts .picked{background:var(--l);box-shadow:none}
+.wrong .opts .picked{background:#b5452e;color:#fff;box-shadow:none}
+.back .verdict{display:block;width:max-content;border-radius:99px;padding:1px 12px;margin-bottom:8px;font-size:14px;background:var(--l);color:#1f3527}
+.wrong .back .verdict{background:#b5452e;color:#fff}
+.back .turn{margin-top:auto;min-height:32px;padding:0;background:none;color:inherit;font-size:13px;text-align:left;opacity:.8}
+@media (min-width:900px) and (min-height:600px){.front .pic{height:46%}.opts{padding-top:4px}.opts button{min-height:34px;font-size:13px}.back .turn{min-height:26px}.back .verdict{margin-bottom:4px;font-size:13px}}
+/* room: falling leaves and message */
+.party{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+.party i{position:absolute;top:-24px;left:var(--x);width:18px;height:12px;border-radius:2px 14px 2px 14px;background:var(--l);animation:fall 2.6s var(--wait) ease-in both}
+.party i:nth-child(3n){background:var(--y)}.party i:nth-child(3n+1){background:var(--f)}
+@keyframes fall{from{transform:none;opacity:1}80%{opacity:1}to{transform:translateY(620px) rotate(var(--turn));opacity:0}}
+.cheer{position:absolute;z-index:4;left:50%;top:45%;margin:0;transform:translate(-50%,-50%) scale(.8);opacity:0;pointer-events:none;background:var(--y);color:#1f3527;font-family:Fredoka;font-weight:600;font-size:clamp(16px,2vw,24px);line-height:1.2;text-align:center;border-radius:18px;padding:12px 20px;box-shadow:0 8px 24px #0003;transition:opacity .3s,transform .3s;width:max-content;max-width:88%}
+.cheer.show{opacity:1;transform:translate(-50%,-50%)}
+@media(prefers-reduced-motion:reduce){.party{display:none}}
+/* answer side: picture sits beside the verdict, so long answers fit */
+.back .pic{position:absolute;top:12px;right:12px;margin:0;width:40px;height:40px;padding:4px}
+.back .verdict{margin-bottom:14px}
+@media (min-width:900px) and (min-height:600px){.back .pic{top:8px;right:10px;width:42px;height:42px;padding:4px}.back .verdict{margin-bottom:8px}}
+@media (min-width:900px) and (min-height:600px) and (max-height:700px){.front .pic{height:38%}.back small{font-size:14px}.back p{font-size:11.5px;line-height:1.25;margin-top:3px}.back .turn{min-height:20px}.back .pic{width:32px;height:32px}.back .verdict{margin-bottom:4px}.face{padding:8px 11px}}
+.back small{display:block}
+@media (min-width:900px) and (min-height:600px){.back .pic{top:8px;width:36px;height:36px;padding:3px}.back .verdict{margin-bottom:14px}}
+@media (min-width:900px) and (min-height:600px) and (max-height:700px){.back .pic{top:6px;width:30px;height:30px}.back .verdict{margin-bottom:8px}}
+@media(max-width:600px){.opts{gap:4px}.opts button{padding:4px 2px;font-size:13px}}
